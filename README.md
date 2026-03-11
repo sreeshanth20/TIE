@@ -1,49 +1,128 @@
 # TIE — Travel Intelligence Engine
 
-> Next-generation AI travel intelligence platform powered by Google Gemini 1.5 Flash
+TIE (Travel Intelligence Engine) is a full-stack AI-powered travel planning web application that helps users plan trips intelligently with AI-generated itineraries, real-time location exploration, and safety insights.
 
-## Quick Start
+## 🌐 Live Demo
 
-```bash
-# 1. Clone / extract the project
-cd TIE
+Frontend: https://tie-chi.vercel.app
+Backend API: https://tie-st7i.onrender.com
 
-# 2. Setup Backend
-cd backend
-cp .env.example .env          # fill in your API keys
-npm install
-npm run dev                   # runs on http://localhost:5000
+## 🚀 Features
 
-# 3. Setup Frontend (new terminal)
-cd ../frontend
-cp .env.example .env          # set VITE_API_URL etc.
-npm install
-npm run dev                   # runs on http://localhost:5173
+* AI-generated travel itinerary planning
+* User authentication with JWT
+* City exploration and place recommendations
+* Live trip management
+* Smart travel alarm system
+* Safety information for travel locations
+
+## 🛠 Tech Stack
+
+Frontend
+
+* React (Vite)
+* TailwindCSS
+* Axios
+
+Backend
+
+* Node.js
+* Express.js
+* MongoDB (Atlas)
+* JWT Authentication
+
+AI & APIs
+
+* Gemini AI API
+* External Places API
+
+Deployment
+
+* Frontend: Vercel
+* Backend: Render
+
+## 📁 Project Structure
+
+```
+TIE
+├── backend
+│   ├── middleware
+│   ├── models
+│   ├── routes
+│   ├── utils
+│   └── server.js
+│
+├── frontend
+│   ├── src
+│   │   ├── components
+│   │   ├── hooks
+│   │   ├── pages
+│   │   ├── styles
+│   │   └── utils
+│   └── App.jsx
+│
+├── docs
+└── README.md
 ```
 
-## Required API Keys (add to backend/.env)
+## ⚙️ Installation (Local Setup)
 
-| Key | Where to get |
-|-----|-------------|
-| `GEMINI_API_KEY` | https://aistudio.google.com/app/apikey |
-| `GOOGLE_PLACES_API_KEY` | https://console.cloud.google.com (Places API) |
-| `MONGODB_URI` | https://cloud.mongodb.com (free cluster) |
-| `JWT_SECRET` | any random 32-char string |
+Clone the repository
 
-## Features
+```
+git clone https://github.com/sreeshanth20/TIE.git
+cd TIE
+```
 
-- ✦ **AI Trip Planner** — Gemini 1.5 Flash generates day-wise itineraries
-- 🌍 **Country → City → Places** — Google Places API with map routes
-- 🔔 **Smart Location Alarm** — GPS proximity alerts
-- 📍 **Live Trip Mode** — Real-time adaptive itinerary with delay detection
-- 🗺 **Leaflet.js Maps** — OpenStreetMap + OSRM routing
-- 🏥 **Safety Markers** — Overpass API for hospitals & police
-- 🔐 **JWT Auth** — Signup / Login with protected routes
+Install backend dependencies
 
-## Tech Stack
+```
+cd backend
+npm install
+```
 
-**Frontend:** React + Vite, Tailwind CSS, React Router, Leaflet.js  
-**Backend:** Node.js, Express.js, MongoDB + Mongoose, JWT  
-**AI:** Google Gemini 1.5 Flash  
-**Maps:** OpenStreetMap, OSRM, Leaflet.js  
-**Data:** Google Places API, Overpass API  
+Install frontend dependencies
+
+```
+cd ../frontend
+npm install
+```
+
+Run backend
+
+```
+npm run dev
+```
+
+Run frontend
+
+```
+npm run dev
+```
+
+## 🔑 Environment Variables
+
+Backend `.env`
+
+```
+MONGODB_URI=
+GEMINI_API_KEY=
+JWT_SECRET=
+```
+
+Frontend `.env`
+
+```
+VITE_API_URL=http://localhost:5000
+```
+
+## 📌 Future Improvements
+
+* Real-time travel alerts
+* Mobile responsive improvements
+* Trip sharing between users
+* More AI-based travel suggestions
+
+---
+
+Built by **Sreeshanth Reddy**
